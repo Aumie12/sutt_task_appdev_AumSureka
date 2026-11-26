@@ -7,7 +7,7 @@ An Expo + TypeScript app using Expo Router.
 
 **Tested on:** Samsung Galaxy A57 (Expo Go)   <!-- change to your device -->
 
-![App running]: ![alt text] please refer to the App_running.jpeg photo, first time it ran so well aah
+![App running](screenshots/app-running.jpeg)
 
 ## How to run
 1. `npm install`
